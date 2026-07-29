@@ -40,7 +40,7 @@ Structure qui marche dans cette niche :
 | Palier | Contenu | Prix indicatif |
 |---|---|---|
 | Gratuit | Alerte à J+0, tous produits | 0 € |
-| Payant | Alerte **anticipée**, filtres pointure/marque/région, webhook, historique des restocks, notifs illimitées | 8–15 €/mo |
+| Payant | Alerte **anticipée**, filtres pointure/marque/région, webhook, historique des restocks, notifs illimitées | **25–50 €/mo** ([grilles réelles](PLAN-SNKRS.md)) |
 
 **Preuve : Akari Tickets, 17 000 $/mois, 855 K$ cumulés.** Groupe d'alertes temps
 réel sur des stocks limités — billets de concert au lieu de sneakers. Modèle
@@ -89,7 +89,7 @@ pas comme une destination.**
 
 ### 4. Vendre la donnée, pas l'alerte (B2B)
 
-Tu produis déjà un flux de données restock. Les consommateurs paient 10 €/mois ;
+Tu produis déjà un flux de données restock. Les particuliers paient 25–50 €/mois ;
 les autres bots, apps et revendeurs pros paieraient bien plus pour le flux brut.
 
 Deux preuves de ce que vaut la couche infra dans cette niche :
@@ -164,27 +164,14 @@ auras écrit pour SNKRS se redéploie sur Polymarket sans le réécrire.
 
 ## Calibrer sur ton audience
 
-Je ne connais pas la taille de ton compte SNKRS, et c'est **la variable qui décide
-si l'idée 1 suffit ou si elle n'est qu'un tremplin vers l'idée 2.**
-
-Ordres de grandeur pour un abonnement à 10 €/mois :
-
-| Audience | à 1 % converti | à 3 % converti |
-|---:|---:|---:|
-| 10 000 | 1 000 €/mo | 3 000 €/mo |
-| 50 000 | 5 000 €/mo | 15 000 €/mo |
-| 100 000 | 10 000 €/mo | 30 000 €/mo |
-
-⚠️ **Ces taux de 1–3 % sont une hypothèse de planification, pas une donnée
-TrustMRR.** TrustMRR vérifie les revenus, pas les taux de conversion. Prends-les
-comme une fourchette pour te situer, à remplacer par tes vrais chiffres dès le
-premier mois de paywall.
-
-Lecture : **en dessous de ~30 000 abonnés, l'idée 1 seule ne fait pas un revenu
-sérieux** — elle sert alors à valider que ton audience paie, puis à financer
-l'idée 2. Au-dessus, elle peut suffire à vivre pendant que tu construis la suite.
-
----
+> **Mise à jour — chiffres réels.** Cette section supposait 10 €/mois et 1–3 % de
+> conversion. Les fiches vérifiées d'Akari et ControlResell donnent un ARPU réel
+> de **77 $ et 42 $**, et une conversion utilisateur→payant de **29,6 %** chez les
+> deux. Le prix d'entrée du marché est à 20 €, pas 10 €.
+>
+> Le calibrage à jour pour un canal de 5 000 actifs/jour est dans
+> **[PLAN-SNKRS.md](PLAN-SNKRS.md)**, avec la trajectoire comparée des deux
+> modèles : Akari −69 % sur 12 mois, ControlResell +1 004 %.
 
 ## Le plan que je suivrais
 
