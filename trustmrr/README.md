@@ -9,6 +9,7 @@ veut refaire une app.
 - [STRATEGIE-AUDIENCES.md](STRATEGIE-AUDIENCES.md) — quoi construire quand on a déjà une audience (finance/crypto et mode/sneakers)
 - [IDEES-BUSINESS.md](IDEES-BUSINESS.md) — 7 idées classées par vitesse de rentabilité, en partant d'un canal SNKRS existant
 - [PLAN-SNKRS.md](PLAN-SNKRS.md) — plan chiffré sur un canal de 60 k abonnés / 5 k actifs par jour, calibré sur l'ARPU réel des produits de référence
+- **[LANCEMENT-TEST.md](LANCEMENT-TEST.md) — le test à monter en une demi-journée, avec les seuils de décision à J+7**
 
 ## Accès aux données : utiliser l'API officielle
 

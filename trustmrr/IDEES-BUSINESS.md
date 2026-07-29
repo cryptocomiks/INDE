@@ -48,9 +48,9 @@ identique au tien. Ils facturent, tu ne factures pas.
 
 - **1er € : quelques jours.** Stripe + un rôle premium.
 - **Le vrai risque : ton palier gratuit est déjà trop bon.** Si les gens ont déjà
-  tout, il n'y a rien à vendre. Le levier le plus propre est **l'avance en
-  temps** — 30 à 120 secondes suffisent dans cette niche, et ça ne dégrade pas le
-  gratuit.
+  tout, il n'y a rien à vendre. Le levier à privilégier en v1 est **le filtre par
+  pointure**, pas l'avance en temps : il ajoute de la valeur au payant sans rien
+  retirer au gratuit. Voir [LANCEMENT-TEST.md](LANCEMENT-TEST.md).
 - **Le plafond est ton audience.** C'est le point faible : cette idée ne grandit
   pas toute seule. D'où l'idée 2.
 

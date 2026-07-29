@@ -117,11 +117,15 @@ production ce week-end.
 | Palier | Contenu | Prix |
 |---|---|---|
 | Gratuit | Alerte à J+0, tout le monde | 0 € |
-| **Premium** | Avance de 30–120 s, filtres pointure/marque/région, webhook, historique restocks | **24,99 €/mo** |
+| **Premium** | **Filtre par pointure** (l'irritant n°1), filtres marque/région, notification directe, historique restocks | **24,99 €/mo** |
 | Pro | + accès API, alertes illimitées, support prioritaire | 49,99 €/mo |
 
 Ne descends pas sous 20 €. Akari vend son palier principal 65 £ ; en te plaçant à
 25 € tu es déjà l'option accessible du marché.
+
+> Pour le **test** des sept premiers jours, n'ouvre que le palier à 24,99 € : deux
+> paliers donnent deux signaux flous au lieu d'un signal net. Le palier Pro
+> s'ajoute une fois le taux connu. Détail dans [LANCEMENT-TEST.md](LANCEMENT-TEST.md).
 
 **Objectif de cette étape : mesurer ton vrai taux de conversion.** Pas maximiser
 le revenu. Tu remplaces la colonne du tableau ci-dessus par ton chiffre réel, et
