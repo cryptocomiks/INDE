@@ -7,6 +7,7 @@ veut refaire une app.
 **➡️ Les résultats :**
 - [ANALYSE.md](ANALYSE.md) — quelle catégorie et quelles apps refaire, dans l'absolu
 - [STRATEGIE-AUDIENCES.md](STRATEGIE-AUDIENCES.md) — quoi construire quand on a déjà une audience (finance/crypto et mode/sneakers)
+- [IDEES-BUSINESS.md](IDEES-BUSINESS.md) — 7 idées classées par vitesse de rentabilité, en partant d'un canal SNKRS existant
 
 ## Accès aux données : utiliser l'API officielle
 
