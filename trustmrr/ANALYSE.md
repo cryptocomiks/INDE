@@ -1,6 +1,6 @@
 # TrustMRR — quelle catégorie et quelles apps refaire
 
-Analyse du 29 juillet 2026. Données : 390 startups (le top 30 de 13 catégories)
+Analyse du 29 juillet 2026. Données : 510 startups (le top 30 de 17 catégories)
 + 39 annonces en vente avec prix demandé. Sources et méthode en bas de page.
 
 ---
@@ -23,7 +23,7 @@ Le chiffre qui compte quand on veut refaire une app, c'est le **revenu
 récurrent**. Sur ce critère E-commerce s'effondre :
 
 > **Seules 40 % des 30 meilleures startups E-commerce ont un MRR non nul.**
-> C'est le pire ratio des 13 catégories analysées. La médiane des autres est de 80 %.
+> C'est le pire ratio des 17 catégories analysées. La médiane des autres est de 80 %.
 
 Ne pars pas sur E-commerce parce que c'est premier sur `/stats`. Ce n'est pas
 le même métier.
@@ -38,19 +38,23 @@ divise donc le MRR du top 30 par le nombre de startups déjà présentes.
 
 | # | Catégorie | Concurrents | % avec MRR | MRR médian | **MRR / concurrent** |
 |---|---|---:|---:|---:|---:|
-| 🥇 | **Sales** | **259** | **90 %** | 15 000 $ | **4 641 $** |
+| 🥇 | **Sales** | 259 | 90 % | 15 000 $ | **4 641 $** |
 | 🥈 | Security | 128 | 87 % | 2 250 $ | 2 587 $ |
 | 🥉 | Content Creation | 1 822 | 83 % | 23 000 $ | 2 456 $ |
 | 4 | Analytics | 983 | 77 % | 28 000 $ | 1 499 $ |
-| 5 | Customer Support | 279 | 80 % | 7 750 $ | 1 330 $ |
-| 6 | Education | 696 | 83 % | 12 000 $ | 968 $ |
-| 7 | Social Media | 716 | 80 % | 20 500 $ | 952 $ |
-| 8 | E-commerce | 426 | **40 %** | 9 350 $ | 759 $ |
-| 9 | Artificial Intelligence | **3 348** | 77 % | 29 000 $ | 518 $ |
-| 10 | Mobile Apps | 1 563 | 83 % | 19 000 $ | 516 $ |
-| 11 | Productivity | 2 585 | 90 % | 20 000 $ | 429 $ |
-| 12 | Fintech | 360 | 57 % | 2 700 $ | 371 $ |
-| 13 | Utilities | 465 | 60 % | 3 150 $ | 266 $ |
+| 5 | Crypto & Web3 | 53 | 50 % | 915 $ | 1 331 $ |
+| 6 | Customer Support | 279 | 80 % | 7 750 $ | 1 330 $ |
+| 7 | Marketing | 1 142 | 80 % | 23 000 $ | 1 087 $ |
+| 8 | Education | 696 | 83 % | 12 000 $ | 968 $ |
+| 9 | Social Media | 716 | 80 % | 20 500 $ | 952 $ |
+| 10 | E-commerce | 426 | 40 % | 9 350 $ | 759 $ |
+| 11 | Artificial Intelligence | 3 348 | 77 % | 29 000 $ | 518 $ |
+| 12 | Mobile Apps | 1 563 | 83 % | 19 000 $ | 516 $ |
+| 13 | Community | 194 | 60 % | 2 550 $ | 469 $ |
+| 14 | Productivity | 2 585 | 90 % | 20 000 $ | 429 $ |
+| 15 | Fintech | 360 | 57 % | 2 700 $ | 371 $ |
+| 16 | News & Magazines | 47 | 53 % | 97 $ | 308 $ |
+| 17 | Utilities | 465 | 60 % | 3 150 $ | 266 $ |
 
 ### La réponse : **Sales**
 
@@ -166,7 +170,7 @@ Deux conséquences directes :
 **Sources** (toutes publiques, aucune authentification) :
 
 - `/stats` — classement officiel des catégories
-- `/category/{slug}` — 13 catégories, top 30 chacune → 390 startups
+- `/category/{slug}` — 17 catégories, top 30 chacune → 510 startups
 - `/api/ai` — 39 annonces avec prix demandé, multiple et marge
 - `/llms.txt` — documentation de l'accès officiel
 
@@ -181,9 +185,8 @@ Twitter.
   l'intégralité. Les MRR médians ci-dessus décrivent donc **le plafond** de
   chaque catégorie, pas ce que gagne une app moyenne. Le nombre de concurrents,
   lui, est bien le total réel annoncé par le site.
-- 13 catégories sur 31 ont été analysées : les 10 du classement officiel plus
-  Mobile Apps, Fintech et Productivity. Lancer `scraper.py` sans `--categories`
-  couvre les 31.
+- 17 catégories sur 31 ont été analysées. Lancer `scraper.py` sans
+  `--categories` couvre les 31.
 - Le MRR est à zéro pour les business purement transactionnels (paiement
   unique). Un MRR à 0 avec un CA élevé n'est pas une erreur : c'est un modèle
   économique différent.

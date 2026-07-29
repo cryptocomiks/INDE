@@ -4,7 +4,9 @@ Collecte les revenus vérifiés publiés par [TrustMRR](https://trustmrr.com) et
 classe catégories et produits selon leur intérêt financier pour quelqu'un qui
 veut refaire une app.
 
-**➡️ Les résultats sont dans [ANALYSE.md](ANALYSE.md).**
+**➡️ Les résultats :**
+- [ANALYSE.md](ANALYSE.md) — quelle catégorie et quelles apps refaire, dans l'absolu
+- [STRATEGIE-AUDIENCES.md](STRATEGIE-AUDIENCES.md) — quoi construire quand on a déjà une audience (finance/crypto et mode/sneakers)
 
 ## Accès aux données : utiliser l'API officielle
 
@@ -63,7 +65,8 @@ python -m trustmrr.analyze --top 20 --json   # JSON
 | `data/discovery.json` | récentes + plus fortes croissances (généré en live) |
 | `data/analysis.json` | classements calculés |
 
-Les données versionnées ici datent du **29 juillet 2026**.
+Les données versionnées ici datent du **29 juillet 2026** : 17 catégories,
+510 startups, 39 annonces avec prix.
 
 ## Comment le classement est calculé
 

@@ -49,6 +49,18 @@
       "rebuildable": 9
     },
     {
+      "slug": "crypto-web3",
+      "title": "Crypto & Web3 startups",
+      "competitors": 53,
+      "listed": 30,
+      "recurring_share": 50,
+      "median_mrr": 915,
+      "top_mrr": 33000,
+      "total_mrr": 70541,
+      "mrr_per_competitor": 1331,
+      "rebuildable": 5
+    },
+    {
       "slug": "customer-support",
       "title": "Customer Support startups",
       "competitors": 279,
@@ -59,6 +71,18 @@
       "total_mrr": 371101,
       "mrr_per_competitor": 1330,
       "rebuildable": 10
+    },
+    {
+      "slug": "marketing",
+      "title": "Marketing startups",
+      "competitors": 1142,
+      "listed": 30,
+      "recurring_share": 80,
+      "median_mrr": 23000,
+      "top_mrr": 502000,
+      "total_mrr": 1241236,
+      "mrr_per_competitor": 1087,
+      "rebuildable": 14
     },
     {
       "slug": "education",
@@ -121,6 +145,18 @@
       "rebuildable": 11
     },
     {
+      "slug": "community",
+      "title": "Community startups",
+      "competitors": 194,
+      "listed": 30,
+      "recurring_share": 60,
+      "median_mrr": 2550,
+      "top_mrr": 28000,
+      "total_mrr": 90955,
+      "mrr_per_competitor": 469,
+      "rebuildable": 5
+    },
+    {
       "slug": "productivity",
       "title": "Productivity startups",
       "competitors": 2585,
@@ -143,6 +179,18 @@
       "total_mrr": 133486,
       "mrr_per_competitor": 371,
       "rebuildable": 8
+    },
+    {
+      "slug": "news-magazines",
+      "title": "News & Magazines startups",
+      "competitors": 47,
+      "listed": 30,
+      "recurring_share": 53,
+      "median_mrr": 97,
+      "top_mrr": 9200,
+      "total_mrr": 14486,
+      "mrr_per_competitor": 308,
+      "rebuildable": 1
     },
     {
       "slug": "utilities",
@@ -291,6 +339,17 @@
       "score": 22173
     },
     {
+      "slug": "web3forms",
+      "name": "Web3Forms",
+      "category": "crypto-web3",
+      "tagline": "Contact Form API for Modern Websites",
+      "mrr": 33000.0,
+      "arr": 396000,
+      "for_sale": false,
+      "url": "https://trustmrr.com/startup/web3forms",
+      "score": 21232
+    },
+    {
       "slug": "stack-influence",
       "name": "Stack Influence",
       "category": "content-creation",
@@ -366,17 +425,6 @@
       "for_sale": true,
       "url": "https://trustmrr.com/startup/marky",
       "score": 17586
-    },
-    {
-      "slug": "setsmart",
-      "name": "SetSmart",
-      "category": "sales",
-      "tagline": "AI sales setter that automatically qualifies your leads and books calls via Instagram DMs and WhatsApp. Custom scripts, smart filtering, direct calendar booking, 24/7. Integrates with Calendly, GHL, Zapier, Make and more. Setup in minutes.",
-      "mrr": 17000.0,
-      "arr": 204000,
-      "for_sale": true,
-      "url": "https://trustmrr.com/startup/setsmart",
-      "score": 17000
     }
   ],
   "multiples": {
